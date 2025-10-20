@@ -1,0 +1,20 @@
+# Ignore Python virtual environments
+venv/
+__pycache__/
+*.pyc
+
+# Ignore Streamlit temporary files
+.streamlit/
+
+# Ignore vectorstore and Chroma cache
+chroma_store/
+*.bin
+*.sqlite3
+
+# Ignore environment and API keys
+.env
+.env.*
+
+# Ignore any log or temp files
+*.log
+*.tmp

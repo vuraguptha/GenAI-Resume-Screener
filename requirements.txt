@@ -1,0 +1,15 @@
+streamlit
+langchain-community
+langchain-core
+langchain-chroma
+langchain-text-splitters
+langchain-google-genai
+google-generativeai
+python-dotenv
+docx2txt
+pypdf
+chromadb
+
+# pip uninstall -y langchain langchain-core langchain-community langchain-chroma langchain-text-splitters langchain-google-genai chromadb
+# pip show langchain-core langchain-community langchain-chroma langchain-google-genai chromadb
+# 
